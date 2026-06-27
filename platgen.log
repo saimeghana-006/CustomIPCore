@@ -1,0 +1,360 @@
+Release 12.4 - platgen Xilinx EDK 12.4 Build EDK_MS4.81d
+ (nt)
+Copyright (c) 1995-2010 Xilinx, Inc.  All rights reserved.
+
+Command Line: platgen -p xc5vfx70tff1136-1 -lang vhdl -msg
+__xps/ise/xmsgprops.lst system.mhs 
+
+Parse E:/meg_cust_ip_final/system.mhs ...
+
+Read MPD definitions ...
+
+Overriding IP level properties ...
+INFO:EDK:1560 - IPNAME:ppc440mc_ddr2 INSTANCE:DDR2_SDRAM -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\ppc440mc_ddr2_v3_00_
+   c\data\ppc440mc_ddr2_v2_1_0.mpd line 103 - tcl is overriding PARAMETER
+   C_IODELAY_GRP value to DDR2_SDRAM
+
+Computing clock values...
+
+Performing IP level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION IPLEVEL_DRC_PROC...
+Address Map for Processor ppc440_0
+  (0b0000000000-0b0011111111) ppc440_0	
+  (0000000000-0x0fffffff) DDR2_SDRAM	ppc440_0_PPC440MC
+  (0x81800000-0x8180ffff) xps_intc_0	plb_v46_0
+  (0x81818000-0x81819fff) mix_ip_0	plb_v46_0
+  (0x84000000-0x8400ffff) RS232_Uart_1	plb_v46_0
+  (0xffff8000-0xffffffff) xps_bram_if_cntlr_1	plb_v46_0
+INFO:EDK:1560 - IPNAME:plb_v46 INSTANCE:plb_v46_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\plb_v46_v1_05_a\data
+   \plb_v46_v2_1_0.mpd line 69 - tool is overriding PARAMETER
+   C_PLBV46_NUM_MASTERS value to 1
+INFO:EDK:1560 - IPNAME:plb_v46 INSTANCE:plb_v46_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\plb_v46_v1_05_a\data
+   \plb_v46_v2_1_0.mpd line 70 - tool is overriding PARAMETER
+   C_PLBV46_NUM_SLAVES value to 4
+INFO:EDK:1560 - IPNAME:plb_v46 INSTANCE:plb_v46_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\plb_v46_v1_05_a\data
+   \plb_v46_v2_1_0.mpd line 71 - tool is overriding PARAMETER C_PLBV46_MID_WIDTH
+   value to 1
+INFO:EDK:1560 - IPNAME:plb_v46 INSTANCE:plb_v46_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\plb_v46_v1_05_a\data
+   \plb_v46_v2_1_0.mpd line 73 - tool is overriding PARAMETER C_PLBV46_DWIDTH
+   value to 128
+INFO:EDK:1560 - IPNAME:xps_bram_if_cntlr INSTANCE:xps_bram_if_cntlr_1 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\xps_bram_if_cntlr_v1
+   _00_b\data\xps_bram_if_cntlr_v2_1_0.mpd line 73 - tool is overriding
+   PARAMETER C_SPLB_DWIDTH value to 128
+INFO:EDK:1560 - IPNAME:xps_bram_if_cntlr INSTANCE:xps_bram_if_cntlr_1 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\xps_bram_if_cntlr_v1
+   _00_b\data\xps_bram_if_cntlr_v2_1_0.mpd line 74 - tool is overriding
+   PARAMETER C_SPLB_NUM_MASTERS value to 1
+INFO:EDK:1560 - IPNAME:xps_bram_if_cntlr INSTANCE:xps_bram_if_cntlr_1 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\xps_bram_if_cntlr_v1
+   _00_b\data\xps_bram_if_cntlr_v2_1_0.mpd line 78 - tool is overriding
+   PARAMETER C_SPLB_SMALLEST_MASTER value to 128
+INFO:EDK:1560 - IPNAME:bram_block INSTANCE:xps_bram_if_cntlr_1_bram -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\d
+   ata\bram_block_v2_1_0.mpd line 67 - tool is overriding PARAMETER C_MEMSIZE
+   value to 0x8000
+INFO:EDK:1560 - IPNAME:bram_block INSTANCE:xps_bram_if_cntlr_1_bram -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\d
+   ata\bram_block_v2_1_0.mpd line 68 - tool is overriding PARAMETER
+   C_PORT_DWIDTH value to 64
+INFO:EDK:1560 - IPNAME:bram_block INSTANCE:xps_bram_if_cntlr_1_bram -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\bram_block_v1_00_a\d
+   ata\bram_block_v2_1_0.mpd line 70 - tool is overriding PARAMETER C_NUM_WE
+   value to 8
+INFO:EDK:1560 - IPNAME:xps_uartlite INSTANCE:RS232_Uart_1 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\xps_uartlite_v1_01_a
+   \data\xps_uartlite_v2_1_0.mpd line 71 - tool is overriding PARAMETER
+   C_SPLB_DWIDTH value to 128
+INFO:EDK:1560 - IPNAME:xps_intc INSTANCE:xps_intc_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\xps_intc_v2_01_a\dat
+   a\xps_intc_v2_1_0.mpd line 71 - tool is overriding PARAMETER C_SPLB_DWIDTH
+   value to 128
+INFO:EDK:1560 - IPNAME:mix_ip INSTANCE:mix_ip_0 -
+   E:\meg_cust_ip_final\pcores\mix_ip_v1_00_a\data\mix_ip_v2_1_0.mpd line 27 -
+   tool is overriding PARAMETER C_SPLB_NUM_MASTERS value to 1
+INFO:EDK:1560 - IPNAME:mix_ip INSTANCE:mix_ip_0 -
+   E:\meg_cust_ip_final\pcores\mix_ip_v1_00_a\data\mix_ip_v2_1_0.mpd line 28 -
+   tool is overriding PARAMETER C_SPLB_MID_WIDTH value to 1
+INFO:EDK:1560 - IPNAME:mix_ip INSTANCE:mix_ip_0 -
+   E:\meg_cust_ip_final\pcores\mix_ip_v1_00_a\data\mix_ip_v2_1_0.mpd line 32 -
+   tool is overriding PARAMETER C_SPLB_SMALLEST_MASTER value to 128
+
+Checking platform address map ...
+
+Checking platform configuration ...
+IPNAME:plb_v46 INSTANCE:plb_v46_0 - E:\meg_cust_ip_final\system.mhs line 60 - 1
+master(s) : 4 slave(s)
+
+Checking port drivers...
+WARNING:EDK:2098 - PORT:tdi_in CONNECTOR:bscan_tdi -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 91 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2098 - PORT:reset_in CONNECTOR:bscan_reset -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 92 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2098 - PORT:shift_in CONNECTOR:bscan_shift -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 93 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2098 - PORT:update_in CONNECTOR:bscan_update -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 94 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2098 - PORT:sel_in CONNECTOR:bscan_sel1 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 95 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2098 - PORT:drck_in CONNECTOR:bscan_drck1 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 96 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2099 - PORT:Peripheral_Reset CONNECTOR:sys_periph_reset -
+   E:\meg_cust_ip_final\system.mhs line 207 - floating connection!
+WARNING:EDK:2099 - PORT:tdo_out CONNECTOR:bscan_tdo1 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 97 - floating connection!
+
+Performing Clock DRCs...
+
+Performing Reset DRCs...
+
+Overriding system level properties...
+INFO:EDK:1560 - IPNAME:ppc440_virtex5 INSTANCE:ppc440_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\ppc440_virtex5_v1_01
+   _a\data\ppc440_virtex5_v2_1_0.mpd line 122 - tcl is overriding PARAMETER
+   C_PPC440MC_ADDR_BASE value to 0x00000000
+INFO:EDK:1560 - IPNAME:ppc440_virtex5 INSTANCE:ppc440_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\ppc440_virtex5_v1_01
+   _a\data\ppc440_virtex5_v2_1_0.mpd line 123 - tcl is overriding PARAMETER
+   C_PPC440MC_ADDR_HIGH value to 0x0fffffff
+INFO:EDK:1560 - IPNAME:jtagppc_cntlr INSTANCE:jtagppc_cntlr_inst -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\jtagppc_cntlr_v2_01_
+   c\data\jtagppc_cntlr_v2_1_0.mpd line 68 - tcl is overriding PARAMETER
+   C_NUM_PPC_USED value to 1
+INFO:EDK:1560 - IPNAME:xps_intc INSTANCE:xps_intc_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\xps_intc_v2_01_a\dat
+   a\xps_intc_v2_1_0.mpd line 77 - tcl is overriding PARAMETER C_NUM_INTR_INPUTS
+   value to 1
+INFO:EDK:1560 - IPNAME:xps_intc INSTANCE:xps_intc_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\xps_intc_v2_01_a\dat
+   a\xps_intc_v2_1_0.mpd line 78 - tcl is overriding PARAMETER C_KIND_OF_INTR
+   value to 0b11111111111111111111111111111111
+INFO:EDK:1560 - IPNAME:xps_intc INSTANCE:xps_intc_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\xps_intc_v2_01_a\dat
+   a\xps_intc_v2_1_0.mpd line 79 - tcl is overriding PARAMETER C_KIND_OF_EDGE
+   value to 0b11111111111111111111111111111111
+INFO:EDK:1560 - IPNAME:xps_intc INSTANCE:xps_intc_0 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\xps_intc_v2_01_a\dat
+   a\xps_intc_v2_1_0.mpd line 80 - tcl is overriding PARAMETER C_KIND_OF_LVL
+   value to 0b11111111111111111111111111111111
+
+Running system level update procedures...
+
+Running UPDATE Tcl procedures for OPTION SYSLEVEL_UPDATE_PROC...
+
+Running system level DRCs...
+
+Performing System level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+
+Running UPDATE Tcl procedures for OPTION PLATGEN_SYSLEVEL_UPDATE_PROC...
+INFO: The DDR2_SDRAM core has constraints automatically generated by XPS in
+implementation/ddr2_sdram_wrapper/ddr2_sdram_wrapper.ucf.
+It can be overridden by constraints placed in the system.ucf file.
+
+
+Modify defaults ...
+
+Creating stub ...
+
+Processing licensed instances ...
+Completion time: 0.00 seconds
+
+Creating hardware output directories ...
+
+Managing hardware (BBD-specified) netlist files ...
+IPNAME:chipscope_ila INSTANCE:chipscope_ila_0 - E:\meg_cust_ip_final\system.mhs
+line 233 - Copying (BBD-specified) netlist files.
+
+Managing cache ...
+
+Elaborating instances ...
+IPNAME:bram_block INSTANCE:xps_bram_if_cntlr_1_bram -
+E:\meg_cust_ip_final\system.mhs line 80 - elaborating IP
+IPNAME:clock_generator INSTANCE:clock_generator_0 -
+E:\meg_cust_ip_final\system.mhs line 157 - elaborating IP
+ClkGen elaborate status: PASSED
+----------------------------------------
+IPNAME:chipscope_ila INSTANCE:chipscope_ila_0 - E:\meg_cust_ip_final\system.mhs
+line 233 - elaborating IP
+Created elaborate directory hdl/elaborate/chipscope_ila_0_v1_03_a/synhdl/vhdl/
+Generating ChipScope core: chipscope_ila_0 ...
+ChipScope Core Generator command: coregen.exe -b E:/meg_cust_ip_final/implementation/chipscope_ila_0.xco
+Release 12.4 - Xilinx CORE Generator M.81d (nt)
+Copyright (c) 1995-2010 Xilinx, Inc.  All rights reserved.
+All runtime messages will be recorded in
+E:\meg_cust_ip_final\implementation\chipscope_ila_0_wrapper\coregen.log
+Updating project device from '5vfx70t' to 'xc5vfx70t'.
+Wrote file for project 'coregen'.
+Initializing IP model...
+Finished initialising IP model.
+Generating IP...
+Gathering HDL files for chipscope_ila_0 root...
+Creating XST project for chipscope_ila_0...
+Creating XST script file for chipscope_ila_0...
+Creating XST instantiation file for chipscope_ila_0...
+Running XST for chipscope_ila_0...
+XST: HDL Compilation
+XST: Design Hierarchy Analysis
+XST: HDL Analysis
+XST: HDL Synthesis
+XST: Advanced HDL Synthesis
+XST: Low Level Synthesis
+Not generating a VHDL simulation model
+Not generating a Verilog simulation model
+Skipping VHDL instantiation template for chipscope_ila_0...
+Skipping Verilog instantiation template for chipscope_ila_0...
+Initializing IP model...
+Finished initialising IP model.
+Finished Generation Stage.
+Generating IP instantiation template...
+Skipping VHDL instantiation template for chipscope_ila_0...
+Skipping Verilog instantiation template for chipscope_ila_0...
+Finished generating IP instantiation template.
+Generating metadata file...
+Finished generating metadata file.
+Generating ISE file...
+Finished ISE file generation.
+Creating readme './tmp/_cg\chipscope_ila_0_readme.txt'.
+Generating FLIST file...
+Finished FLIST file generation.
+Preparing output directory...
+Finished preparing output directory.
+Moving files to output directory...
+Finished moving files to output directory
+Saved options for project 'coregen'.
+*************************************************************
+IPNAME:chipscope_icon INSTANCE:chipscope_icon_0 -
+E:\meg_cust_ip_final\system.mhs line 244 - elaborating IP
+Created elaborate directory hdl/elaborate/chipscope_icon_0_v1_04_a/synhdl/vhdl/
+Generating ChipScope core: chipscope_icon_0 ...
+ChipScope Core Generator command: coregen.exe -b E:/meg_cust_ip_final/implementation/chipscope_icon_0.xco
+Release 12.4 - Xilinx CORE Generator M.81d (nt)
+Copyright (c) 1995-2010 Xilinx, Inc.  All rights reserved.
+All runtime messages will be recorded in
+E:\meg_cust_ip_final\implementation\chipscope_icon_0_wrapper\coregen.log
+Updating project device from '5vfx70t' to 'xc5vfx70t'.
+Wrote file for project 'coregen'.
+Initializing IP model...
+Finished initialising IP model.
+Generating IP...
+Gathering HDL files for chipscope_icon_0 root...
+Creating XST project for chipscope_icon_0...
+Creating XST script file for chipscope_icon_0...
+Creating XST instantiation file for chipscope_icon_0...
+Running XST for chipscope_icon_0...
+XST: HDL Compilation
+XST: Design Hierarchy Analysis
+XST: HDL Analysis
+XST: HDL Synthesis
+XST: Advanced HDL Synthesis
+XST: Low Level Synthesis
+Not generating a VHDL simulation model
+Not generating a Verilog simulation model
+Skipping VHDL instantiation template for chipscope_icon_0...
+Skipping Verilog instantiation template for chipscope_icon_0...
+Initializing IP model...
+Finished initialising IP model.
+Finished Generation Stage.
+Generating IP instantiation template...
+Skipping VHDL instantiation template for chipscope_icon_0...
+Skipping Verilog instantiation template for chipscope_icon_0...
+Finished generating IP instantiation template.
+Generating metadata file...
+Finished generating metadata file.
+Generating ISE file...
+Finished ISE file generation.
+Creating readme './tmp/_cg\chipscope_icon_0_readme.txt'.
+Generating FLIST file...
+Finished FLIST file generation.
+Preparing output directory...
+Finished preparing output directory.
+Moving files to output directory...
+Finished moving files to output directory
+Saved options for project 'coregen'.
+*************************************************************
+
+Writing HDL for elaborated instances ...
+
+Inserting wrapper level ...
+Completion time: 1.00 seconds
+
+Constructing platform-level connectivity ...
+Completion time: 0.00 seconds
+
+Writing (top-level) BMM ...
+
+Writing (top-level and wrappers) HDL ...
+
+Generating synthesis project file ...
+
+Running XST synthesis ...
+
+INFO:EDK:2502 - The following instances are synthesized with XST. The MPD option
+   IMP_NETLIST=TRUE indicates that a NGC file is to be produced using XST
+   synthesis. IMP_NETLIST=FALSE (default) instances are not synthesized. 
+INSTANCE:ppc440_0 - E:\meg_cust_ip_final\system.mhs line 39 - Running XST
+synthesis
+INSTANCE:plb_v46_0 - E:\meg_cust_ip_final\system.mhs line 60 - Running XST
+synthesis
+INSTANCE:xps_bram_if_cntlr_1 - E:\meg_cust_ip_final\system.mhs line 68 - Running
+XST synthesis
+INSTANCE:xps_bram_if_cntlr_1_bram - E:\meg_cust_ip_final\system.mhs line 80 -
+Running XST synthesis
+INSTANCE:rs232_uart_1 - E:\meg_cust_ip_final\system.mhs line 86 - Running XST
+synthesis
+INSTANCE:ddr2_sdram - E:\meg_cust_ip_final\system.mhs line 101 - Running XST
+synthesis
+INSTANCE:clock_generator_0 - E:\meg_cust_ip_final\system.mhs line 157 - Running
+XST synthesis
+INSTANCE:jtagppc_cntlr_inst - E:\meg_cust_ip_final\system.mhs line 192 - Running
+XST synthesis
+INSTANCE:proc_sys_reset_0 - E:\meg_cust_ip_final\system.mhs line 198 - Running
+XST synthesis
+INSTANCE:xps_intc_0 - E:\meg_cust_ip_final\system.mhs line 210 - Running XST
+synthesis
+INSTANCE:mix_ip_0 - E:\meg_cust_ip_final\system.mhs line 220 - Running XST
+synthesis
+INSTANCE:chipscope_ila_0 - E:\meg_cust_ip_final\system.mhs line 233 - Running
+XST synthesis
+INSTANCE:chipscope_icon_0 - E:\meg_cust_ip_final\system.mhs line 244 - Running
+XST synthesis
+
+Running NGCBUILD ...
+IPNAME:ppc440_0_wrapper INSTANCE:ppc440_0 - E:\meg_cust_ip_final\system.mhs line
+39 - Running NGCBUILD
+IPNAME:rs232_uart_1_wrapper INSTANCE:rs232_uart_1 -
+E:\meg_cust_ip_final\system.mhs line 86 - Running NGCBUILD
+IPNAME:ddr2_sdram_wrapper INSTANCE:ddr2_sdram - E:\meg_cust_ip_final\system.mhs
+line 101 - Running NGCBUILD
+IPNAME:clock_generator_0_wrapper INSTANCE:clock_generator_0 -
+E:\meg_cust_ip_final\system.mhs line 157 - Running NGCBUILD
+IPNAME:xps_intc_0_wrapper INSTANCE:xps_intc_0 - E:\meg_cust_ip_final\system.mhs
+line 210 - Running NGCBUILD
+IPNAME:chipscope_ila_0_wrapper INSTANCE:chipscope_ila_0 -
+E:\meg_cust_ip_final\system.mhs line 233 - Running NGCBUILD
+IPNAME:chipscope_icon_0_wrapper INSTANCE:chipscope_icon_0 -
+E:\meg_cust_ip_final\system.mhs line 244 - Running NGCBUILD
+
+Rebuilding cache ...
+
+Total run time: 168.00 seconds

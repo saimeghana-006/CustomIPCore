@@ -1,0 +1,7 @@
+INFILE=E:\meg_cust_ip_final\implementation\system.ncd
+OUTFILE=E:\meg_cust_ip_final\implementation\system.bit
+FAMILY=Virtex5
+PART=xc5vfx70t-1ff1136
+WORKINGDIR=E:\meg_cust_ip_final\implementation
+LICENSE=ISE
+USER_INFO=0_0_0

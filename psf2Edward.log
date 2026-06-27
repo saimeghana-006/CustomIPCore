@@ -1,0 +1,52 @@
+
+Checking platform configuration ...
+IPNAME:plb_v46 INSTANCE:plb_v46_0 - E:\meg_cust_ip_final\system.mhs line 60 - 1
+master(s) : 4 slave(s)
+
+Checking port drivers...
+WARNING:EDK:2098 - PORT:tdi_in CONNECTOR:bscan_tdi -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 91 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2098 - PORT:reset_in CONNECTOR:bscan_reset -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 92 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2098 - PORT:shift_in CONNECTOR:bscan_shift -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 93 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2098 - PORT:update_in CONNECTOR:bscan_update -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 94 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2098 - PORT:sel_in CONNECTOR:bscan_sel1 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 95 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2098 - PORT:drck_in CONNECTOR:bscan_drck1 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 96 - No driver found. Port will be
+   driven to GND!
+WARNING:EDK:2099 - PORT:Peripheral_Reset CONNECTOR:sys_periph_reset -
+   E:\meg_cust_ip_final\system.mhs line 207 - floating connection!
+WARNING:EDK:2099 - PORT:tdo_out CONNECTOR:bscan_tdo1 -
+   C:\Xilinx\12.4\ISE_DS\EDK\hw\XilinxProcessorIPLib\pcores\chipscope_icon_v1_04
+   _a\data\chipscope_icon_v2_1_0.mpd line 97 - floating connection!
+
+Performing Clock DRCs...
+
+Performing Reset DRCs...
+
+Overriding system level properties...
+
+Running system level update procedures...
+
+Running UPDATE Tcl procedures for OPTION SYSLEVEL_UPDATE_PROC...
+
+Running system level DRCs...
+
+Performing System level DRCs on properties...
+
+Running DRC Tcl procedures for OPTION SYSLEVEL_DRC_PROC...
+Conversion to XML complete.

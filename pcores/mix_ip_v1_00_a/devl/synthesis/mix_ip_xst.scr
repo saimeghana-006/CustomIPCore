@@ -1,0 +1,12 @@
+run
+-opt_level 2
+-opt_mode speed
+-ifmt mixed
+-ifn "E:\meg_cust_ip\pcores\mix_ip_v1_00_a\devl\synthesis\mix_ip_xst.prj"
+-top mix_ip
+-p virtex5
+-ofn "E:\meg_cust_ip\pcores\mix_ip_v1_00_a\devl\synthesis\mix_ip_xst.ngc"
+-iobuf NO
+-rtlview YES
+-hierarchy_separator /
+-work_lib mix_ip_v1_00_a

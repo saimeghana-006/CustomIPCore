@@ -1,0 +1,10 @@
+-batch 
+-create mix_ip 
+-ver 1.00.a 
+-dir "E:\meg_cust_ip" 
+-lang vhdl 
+-bus plbv46 s 
+-reg 5 
+-xps 
+-ise 
+-driver 

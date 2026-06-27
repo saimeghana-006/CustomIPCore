@@ -1,0 +1,15 @@
+##############################################################################
+## Filename:          E:\meg_cust_ip/drivers/mix_ip_v1_00_a/data/mix_ip_v2_1_0.mdd
+## Description:       Microprocessor Driver Definition
+## Date:              Tue Jun 16 14:55:29 2026 (by Create and Import Peripheral Wizard)
+##############################################################################
+
+OPTION psf_version = 2.1.0;
+
+BEGIN DRIVER mix_ip
+
+  OPTION supported_peripherals = (mix_ip);
+  OPTION depends = (common_v1_00_a);
+  OPTION copyfiles = all;
+
+END DRIVER

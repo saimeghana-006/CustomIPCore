@@ -1,0 +1,18 @@
+// File: E:\meg_cust_ip_final\implementation\system_stub.bmm
+
+ADDRESS_MAP ppc440_0 PPC440 100
+	ADDRESS_SPACE xps_bram_if_cntlr_1_bram_combined COMBINED [0xffff8000:0xffffffff]
+		ADDRESS_RANGE RAMB32
+		BUS_BLOCK
+			system_i/xps_bram_if_cntlr_1_bram/xps_bram_if_cntlr_1_bram/ramb36_0 [63:56] INPUT = xps_bram_if_cntlr_1_bram_combined_0.mem ;
+			system_i/xps_bram_if_cntlr_1_bram/xps_bram_if_cntlr_1_bram/ramb36_1 [55:48] INPUT = xps_bram_if_cntlr_1_bram_combined_1.mem ;
+			system_i/xps_bram_if_cntlr_1_bram/xps_bram_if_cntlr_1_bram/ramb36_2 [47:40] INPUT = xps_bram_if_cntlr_1_bram_combined_2.mem ;
+			system_i/xps_bram_if_cntlr_1_bram/xps_bram_if_cntlr_1_bram/ramb36_3 [39:32] INPUT = xps_bram_if_cntlr_1_bram_combined_3.mem ;
+			system_i/xps_bram_if_cntlr_1_bram/xps_bram_if_cntlr_1_bram/ramb36_4 [31:24] INPUT = xps_bram_if_cntlr_1_bram_combined_4.mem ;
+			system_i/xps_bram_if_cntlr_1_bram/xps_bram_if_cntlr_1_bram/ramb36_5 [23:16] INPUT = xps_bram_if_cntlr_1_bram_combined_5.mem ;
+			system_i/xps_bram_if_cntlr_1_bram/xps_bram_if_cntlr_1_bram/ramb36_6 [15:8] INPUT = xps_bram_if_cntlr_1_bram_combined_6.mem ;
+			system_i/xps_bram_if_cntlr_1_bram/xps_bram_if_cntlr_1_bram/ramb36_7 [7:0] INPUT = xps_bram_if_cntlr_1_bram_combined_7.mem ;
+		END_BUS_BLOCK;
+		END_ADDRESS_RANGE;
+	END_ADDRESS_SPACE;
+END_ADDRESS_MAP;
